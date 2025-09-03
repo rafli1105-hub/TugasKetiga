@@ -10,13 +10,13 @@ terjadi ketika sebuah subclass menulis ulang method yang ada di superclass denga
 
 # STEPS
 Abstract
-1. Membuat 3 Interface : BisaDiminum, Menyegarkan, Berenergi
-2. Membuat 3 class abstract : Minuman, MinumanSehat, dan MinumanTidakSehat
-4. Membuat class extends : SusuSapi extends MinumaSehat
-5. Membuat class implements : Kopi extends MinumanTidakSehat implements dari 3 interface tadi
+1. Membuat 3 Interface : Terbang, Berjalan, Makan
+2. Membuat 3 class abstract : Hewan, Burung Purba, dan Burung Modern
+4. Membuat class extends : Kasuari extends burungpurba
+5. Membuat class implements : bebek extends burungmodern implements dari 3 interface tadi
 
 # Overload & Override
-1. Membuat class induk : Kendaraan
+1. Membuat class induk : hewan
 2. Membuat overload
-3. Membuat class turunan : Mobil
+3. Membuat class turunan : burung
 4. Membuat override dari kelas atas
